@@ -27,7 +27,7 @@ If the Vercel project name is not `coffolio-lp`, update `og:url`, `robots.txt`, 
 ## App links
 
 - App: https://my-coffee-app-mu.vercel.app/
-- Support: https://buymeacoffee.com/k_tech_studio
+- Support: https://buymeacoffee.com/k_tech_lab
 - Issues: https://github.com/crossbeat461-a11y/coffolio-lp/issues
 - K-Tech Lab: https://k-techlab.com/
 
