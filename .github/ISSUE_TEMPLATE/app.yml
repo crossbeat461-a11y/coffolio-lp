@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        アプリ本体（https://my-coffee-app-mu.vercel.app/）の不具合や要望です。ソースコードはこのリポジトリにはありません。
+        アプリ本体（https://cofolio.k-techlab.com/）の不具合や要望です。ソースコードはこのリポジトリにはありません。
         App bugs and requests. Source code is not in this repository.
   - type: dropdown
     id: kind
